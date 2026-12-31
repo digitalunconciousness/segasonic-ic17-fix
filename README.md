@@ -26,6 +26,15 @@ Each file is 131072 bytes.
 
 ## Patch and burn
 
+| Patch | What you get | IC17 after | Status |
+|---|---|---|---|
+| `segasonic-ic17-fixup-a-v1.bps` | The fix | `82B00210` | Tested on our board |
+| `segasonic-ic17-stage-select-v2.bps` | The fix and Sega's level select | `115BB017` | MAME only, not stable yet |
+
+Both go on the original IC17 dump. Use one or the other. The steps below are for the fix. For level select,
+use the other file and the other CRC32, and read the
+[release notes](https://github.com/digitalunconciousness/segasonic-ic17-fix/releases/tag/level-select-v2) first.
+
 1. Turn the cabinet off and unplug it before you touch the chips.
 2. Read IC17 twice. Both reads should match the table.
 3. Apply `segasonic-ic17-fixup-a-v1.bps` with a BPS patcher, such as
