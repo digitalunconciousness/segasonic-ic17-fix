@@ -109,4 +109,12 @@ bad. Don't attach ROMs.
 - Claude, Anthropic's coding agent, worked through the disassembly and built the patch and the emulator
   tests with us. We did the bench work.
 
+## License
+
+Our own work in this repo is under the MIT License (see [LICENSE](LICENSE)). That covers the patch
+files, these docs, and any new code the patches add.
+
+Sega's original program code and data are not ours, and the license doesn't cover them. That includes
+the instruction the fix puts back, which is Sega's own. There are no ROMs or dumps here.
+
 Greybard Diagnostic and Design
